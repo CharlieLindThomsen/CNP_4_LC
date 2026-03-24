@@ -1,0 +1,1 @@
+The files in this repository consist of the hyperparameter optimization run for the CNP model (CNP_hyperparameter_optimization.ipynb), and the use of the CNP on two different types of test data, held-out test data (CNP_Held-out_test.ipynb) and independent observation-based data from the MALLORN data set (CNP_Mallorn_test.ipynb)..
